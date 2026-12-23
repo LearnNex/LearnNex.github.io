@@ -180,4 +180,4 @@ Download the **All NCERT Books & Solutions** app and start your journey towards 
 **Developer**: Discom  
 **Rating**: 4.6★ (100K+ downloads)
 
-For more information, visit the [official landing page](https://sush5857.github.io)
+For more information, visit the [official landing page](https://learnnex.github.io)
